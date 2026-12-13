@@ -1,54 +1,107 @@
 {
-  ".github/dependabot.yml": {
-    "hash": "07afc929af00c948",
-    "sizeLines": 17
-  },
-  ".github/pull_request_template.md": {
-    "hash": "2725627b502bd9a4",
-    "sizeLines": 16
-  },
-  ".github/workflows/ci.yml": {
-    "hash": "147a2717a8b17c4c",
-    "sizeLines": 175
-  },
-  ".gitignore": {
-    "hash": "7b15cfae8c5a63b1",
-    "sizeLines": 20
-  },
-  "CHANGELOG.md": {
-    "hash": "007b218f8fe519cf",
-    "sizeLines": 12
-  },
-  "CLAUDE.md": {
-    "hash": "0736cf79dc0e0b3b",
-    "sizeLines": 35
-  },
-  "CONTRIBUTING.md": {
-    "hash": "e5ace273b66e9cfd",
-    "sizeLines": 43
-  },
-  "LICENSE": {
-    "hash": "3972dc9744f6499f",
-    "sizeLines": 675
-  },
-  "clippy.toml": {
-    "hash": "f47870687bec93d4",
-    "sizeLines": 6
-  },
-  "deny.toml": {
-    "hash": "e3533f4749ad3b5c",
-    "sizeLines": 65
-  },
-  "README.md": {
-    "hash": "61a551a94726e8b3",
-    "sizeLines": 24
-  },
-  "rustfmt.toml": {
-    "hash": "d461d42d0e324e3b",
-    "sizeLines": 4
-  },
-  "scripts/check-dco.sh": {
-    "hash": "09c2fc940f2e61eb",
-    "sizeLines": 71
+  "version": "1.0.0",
+  "gitCommitHash": "1a6abebd830a8022e0d223fb7c63f38677682a98",
+  "generatedAt": "2026-12-12T02:29:54.539Z",
+  "files": {
+    ".github/dependabot.yml": {
+      "filePath": ".github/dependabot.yml",
+      "contentHash": "47f4201b87b23ae42a132371553f5b05451f4cb2efc96b7b68707c6a8c566c0e",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 17,
+      "hasStructuralAnalysis": false
+    },
+    ".github/pull_request_template.md": {
+      "filePath": ".github/pull_request_template.md",
+      "contentHash": "c47f34a75288774376f03a880fd7d180746f6034a5e345700913de091adc3f5f",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 15,
+      "hasStructuralAnalysis": false
+    },
+    ".github/workflows/ci.yml": {
+      "filePath": ".github/workflows/ci.yml",
+      "contentHash": "961b7487b66f0dafedc29e2911135b717d692d3d4bbab45eee1b6f5dc71dc989",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 161,
+      "hasStructuralAnalysis": false
+    },
+    "CHANGELOG.md": {
+      "filePath": "CHANGELOG.md",
+      "contentHash": "007b218f8fe519cf6cb17073cdc71d47473f3926a114ef18a1eb11c7101995ae",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 12,
+      "hasStructuralAnalysis": false
+    },
+    "CLAUDE.md": {
+      "filePath": "CLAUDE.md",
+      "contentHash": "eba4108417387e514056bfc8b8a47c6e4b7a9f2e37ad182d9a04b5ead4a4b1fb",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 35,
+      "hasStructuralAnalysis": false
+    },
+    "CONTRIBUTING.md": {
+      "filePath": "CONTRIBUTING.md",
+      "contentHash": "350448b0174003c057f6b7509961d73b67e680808d41e92c6e76c1cab083c976",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 21,
+      "hasStructuralAnalysis": false
+    },
+    "README.md": {
+      "filePath": "README.md",
+      "contentHash": "61a551a94726e8b365044544e55fd6492644442e3e705e98188172e511224e20",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 24,
+      "hasStructuralAnalysis": false
+    },
+    "clippy.toml": {
+      "filePath": "clippy.toml",
+      "contentHash": "f47870687bec93d43189402220733f9f496cb22ec33914d2c35c4dc65c3ffa11",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 6,
+      "hasStructuralAnalysis": false
+    },
+    "deny.toml": {
+      "filePath": "deny.toml",
+      "contentHash": "e3533f4749ad3b5cc1868bf4a1ac96a33af22c34c142249de95883fda9e27bd7",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 65,
+      "hasStructuralAnalysis": false
+    },
+    "rustfmt.toml": {
+      "filePath": "rustfmt.toml",
+      "contentHash": "d461d42d0e324e3bd489a46e068794c0358a9f542c90495ed15ee2e581cb66ad",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 4,
+      "hasStructuralAnalysis": false
+    }
   }
 }
