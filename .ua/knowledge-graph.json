@@ -5,373 +5,231 @@
     "languages": [
       "yaml",
       "markdown",
-      "json",
-      "toml",
-      "shell"
+      "toml"
     ],
     "frameworks": [],
-    "description": "A placeholder scaffold for a MuseScore format plugin for OxiGuitar. MuseScore support was dropped on 9 November 2026; this repository is kept only as an empty scaffold with CI, licensing, and contribution rules shared across all OxiGuitar plugin repositories.",
-    "analyzedAt": "2026-11-26T22:00:00.000Z",
-    "gitCommitHash": "b67306bafee496c5eb5d76ca3d77ef6104d7d1d5",
-    "analyzedCommit": "b67306bafee496c5eb5d76ca3d77ef6104d7d1d5"
+    "description": "A placeholder scaffold for a MuseScore format plugin for OxiGuitar. MuseScore support was dropped on 9 November 2026 — MuseScore's .mscz files are versioned ZIP/XML, so OxiGuitar goes through MusicXML instead. The repository keeps only the layout, CI, licence and contribution rules every OxiGuitar plugin repository starts with; nothing runs.",
+    "analyzedAt": "2026-12-12T02:29:35.000Z",
+    "gitCommitHash": "1a6abebd830a8022e0d223fb7c63f38677682a98"
   },
   "nodes": [
     {
-      "id": "document:README.md",
-      "type": "document",
-      "name": "README.md",
-      "filePath": "README.md",
-      "summary": "Project overview: explains that oxiguitar-musescore is a placeholder scaffold for a MuseScore format plugin for OxiGuitar. States that MuseScore support was dropped on 9 November 2026; users should export from MuseScore as MusicXML instead. Includes credits and licence information.",
+      "id": "pipeline:.github/workflows/ci.yml",
+      "type": "pipeline",
+      "name": "ci.yml",
+      "filePath": ".github/workflows/ci.yml",
+      "summary": "Formatting, lint, tests and licence check. The Rust jobs — fmt, clippy + rustdoc on the MSRV, a six-target test matrix, and cargo-deny — wait for a Cargo.toml: until the repository has one they are skipped, which ci-success counts as passing. The ci-success job sums up every other result and is the check branch rules require before anything merges into develop or main. Made by OxiGuitar's scripts/new-repo.sh with oxiguitar's action pins.",
       "tags": [
-        "documentation",
-        "overview",
-        "oxiguitar-ecosystem"
+        "ci",
+        "github",
+        "github-actions"
       ],
-      "complexity": "simple",
-      "layers": [
-        "documentation"
-      ],
-      "ownership": "mateusrdp"
+      "complexity": "moderate"
     },
     {
       "id": "document:CHANGELOG.md",
       "type": "document",
       "name": "CHANGELOG.md",
       "filePath": "CHANGELOG.md",
-      "summary": "Changelog following Keep a Changelog format and Semantic Versioning. Documents the addition of the Understand Anything knowledge graph analysis for this repository.",
+      "summary": "The changelog, following Keep a Changelog 1.1.0 and Semantic Versioning. Its [Unreleased] section records the knowledge-graph analysis; every other change lands here first.",
       "tags": [
         "documentation",
-        "changelog",
-        "versioning"
+        "changelog"
       ],
-      "complexity": "simple",
-      "layers": [
-        "documentation"
-      ],
-      "ownership": "mateusrdp"
-    },
-    {
-      "id": "document:CONTRIBUTING.md",
-      "type": "document",
-      "name": "CONTRIBUTING.md",
-      "filePath": "CONTRIBUTING.md",
-      "summary": "Contribution guidelines for the repository. Describes branch model (develop/main), pull request workflow, and Developer Certificate of Origin (DCO) sign-off process. Links to the main OxiGuitar contributing guide for code standards.",
-      "tags": [
-        "documentation",
-        "contributing",
-        "dco",
-        "git-workflow"
-      ],
-      "complexity": "moderate",
-      "layers": [
-        "documentation"
-      ],
-      "ownership": "mateusrdp"
+      "complexity": "simple"
     },
     {
       "id": "document:CLAUDE.md",
       "type": "document",
       "name": "CLAUDE.md",
       "filePath": "CLAUDE.md",
-      "summary": "Standing rules for working on this repository with Claude. Covers library policy, telemetry rules, no-emoji policy, DCO sign-off, branch management, Rust version constraints, and PR workflow. References the OxiGuitar START-HERE.md as the source of truth.",
+      "summary": "Standing rules for agent sessions in this repository: libraries exactly as published (no forks, patches or vendored copies), never commit the corpus, no telemetry or network use by the app, no emojis, no commit trailers and no sign-off needed, PRs opened with the REST API, Rust 1.99 from rustup. claude/START-HERE.md in the OxiGuitar project on claude.ai is the source of truth for decisions; this file only repeats the rules.",
       "tags": [
         "documentation",
-        "claude-rules",
-        "standing-rules",
         "agent-instructions"
       ],
-      "complexity": "moderate",
-      "layers": [
-        "documentation"
-      ],
-      "ownership": "mateusrdp"
+      "complexity": "simple"
     },
     {
-      "id": "document:pull_request_template.md",
+      "id": "document:CONTRIBUTING.md",
       "type": "document",
-      "name": "pull_request_template.md",
-      "filePath": ".github/pull_request_template.md",
-      "summary": "Pull request template requiring 'What changed' and 'How to try it' sections, plus a checklist covering tests, docs, CHANGELOG, CREDITS, corpus files, and DCO sign-off.",
+      "name": "CONTRIBUTING.md",
+      "filePath": "CONTRIBUTING.md",
+      "summary": "How to contribute: branch from develop and open pull requests against it, feature branches are squash-merged, develop merges into main with a merge commit, and the ci-success check must be green. Contributors keep the copyright on what they contribute; code standards defer to OxiGuitar's contributing guide.",
       "tags": [
         "documentation",
-        "pull-requests",
-        "templates"
+        "contributing"
       ],
-      "complexity": "simple",
-      "layers": [
-        "documentation"
-      ],
-      "ownership": "mateusrdp"
+      "complexity": "simple"
     },
     {
-      "id": "config:ci.yml",
-      "type": "config",
-      "name": "ci.yml",
-      "filePath": ".github/workflows/ci.yml",
-      "summary": "GitHub Actions CI workflow with jobs for Rust detection, formatting, linting (clippy + docs), testing across 6 platforms, license/advisory checking (cargo-deny), and DCO sign-off verification. The ci-success job aggregates all results.",
+      "id": "document:README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "README.md",
+      "summary": "The repository is a placeholder: MuseScore support was dropped on 9 November 2026 and nothing here runs. MuseScore's own files (.mscz) are a ZIP of XML whose format changes with every major version, so OxiGuitar goes through MusicXML instead — export from MuseScore and open with the MusicXML plugin. What remains is the layout, CI, licence and contribution rules every OxiGuitar plugin repository starts with. GPL-3.0-or-later.",
       "tags": [
-        "ci",
-        "github-actions",
-        "rust",
-        "testing",
-        "linting"
+        "documentation",
+        "readme",
+        "placeholder"
       ],
-      "complexity": "moderate",
-      "layers": [
-        "infrastructure"
-      ],
-      "ownership": "mateusrdp"
-    },
-    {
-      "id": "config:dependabot.yml",
-      "type": "config",
-      "name": "dependabot.yml",
-      "filePath": ".github/dependabot.yml",
-      "summary": "Dependabot configuration for weekly version updates on cargo dependencies and GitHub Actions, with a limit of 5 open PRs per ecosystem.",
-      "tags": [
-        "dependabot",
-        "dependency-management",
-        "automation"
-      ],
-      "complexity": "simple",
-      "layers": [
-        "infrastructure"
-      ],
-      "ownership": "mateusrdp"
-    },
-    {
-      "id": "config:deny.toml",
-      "type": "config",
-      "name": "deny.toml",
-      "filePath": "deny.toml",
-      "summary": "cargo-deny configuration defining allowed licenses (GPL-3.0, MIT, Apache-2.0, BSD, ISC, etc.), advisory policy, ban rules for multiple dependency versions and wildcards, and source restrictions (crates.io and OxiGuitar SDK git only).",
-      "tags": [
-        "license-check",
-        "cargo-deny",
-        "security",
-        "dependencies"
-      ],
-      "complexity": "moderate",
-      "layers": [
-        "configuration"
-      ],
-      "ownership": "mateusrdp"
+      "complexity": "simple"
     },
     {
       "id": "config:clippy.toml",
       "type": "config",
       "name": "clippy.toml",
       "filePath": "clippy.toml",
-      "summary": "Clippy linter configuration setting MSRV to Rust 1.99 and allowing unwrap/expect/panic/indexing in test code.",
+      "summary": "Clippy policy: MSRV 1.99, and unwrap, expect, panic and indexing/slicing are allowed inside tests.",
       "tags": [
-        "clippy",
-        "linting",
-        "rust"
+        "config",
+        "rust",
+        "lint"
       ],
-      "complexity": "simple",
-      "layers": [
-        "configuration"
+      "complexity": "simple"
+    },
+    {
+      "id": "config:deny.toml",
+      "type": "config",
+      "name": "deny.toml",
+      "filePath": "deny.toml",
+      "summary": "cargo-deny policy: CI fails on licences outside the allow-list (every entry GPL-3.0-compatible), on known advisories, on yanked crates, and on dependencies from unknown registries or git sources — the only git source allowed is OxiGuitar's SDK repository, by tag. The six shipped targets are listed so fuzzing-only dependencies are not counted.",
+      "tags": [
+        "config",
+        "rust",
+        "licensing",
+        "security"
       ],
-      "ownership": "mateusrdp"
+      "complexity": "moderate"
     },
     {
       "id": "config:rustfmt.toml",
       "type": "config",
       "name": "rustfmt.toml",
       "filePath": "rustfmt.toml",
-      "summary": "Rust formatter configuration setting edition 2024 with 100-character line width and field init shorthand.",
+      "summary": "rustfmt settings: edition 2024, max width 100, field-init shorthand.",
       "tags": [
-        "rustfmt",
-        "formatting",
-        "rust"
+        "config",
+        "rust",
+        "formatting"
       ],
-      "complexity": "simple",
-      "layers": [
-        "configuration"
-      ],
-      "ownership": "mateusrdp"
+      "complexity": "simple"
     },
     {
-      "id": "script:check-dco.sh",
-      "type": "script",
-      "name": "check-dco.sh",
-      "filePath": "scripts/check-dco.sh",
-      "summary": "Shell script that verifies DCO sign-off on every commit in a git range. Skips automated bot commits (Claude GitHub app, Dependabot) and checks that human commits carry a matching Signed-off-by trailer.",
-      "tags": [
-        "dco",
-        "sign-off",
-        "git",
-        "automation",
-        "shell"
-      ],
-      "complexity": "moderate",
-      "layers": [
-        "infrastructure"
-      ],
-      "ownership": "mateusrdp"
-    },
-    {
-      "id": "config:gitignore",
+      "id": "config:.github/dependabot.yml",
       "type": "config",
-      "name": ".gitignore",
-      "filePath": ".gitignore",
-      "summary": "Git ignore file for the repository, excluding build artifacts, dependency directories, and generated files.",
+      "name": "dependabot.yml",
+      "filePath": ".github/dependabot.yml",
+      "summary": "Weekly Dependabot version updates for the Rust crates and the workflows' GitHub Actions, opened as pull requests into develop, capped at five open PRs per ecosystem.",
       "tags": [
-        "git",
-        "build-artifacts"
+        "config",
+        "github",
+        "dependabot"
       ],
-      "complexity": "simple",
-      "layers": [
-        "configuration"
-      ],
-      "ownership": "mateusrdp"
+      "complexity": "simple"
     },
     {
-      "id": "document:LICENSE",
+      "id": "document:.github/pull_request_template.md",
       "type": "document",
-      "name": "LICENSE",
-      "filePath": "LICENSE",
-      "summary": "GNU General Public License v3.0 or later. The project and its contributions are licensed under GPL-3.0-or-later.",
+      "name": "pull_request_template.md",
+      "filePath": ".github/pull_request_template.md",
+      "summary": "The pull request template: one or two sentences on what changed with the issue or roadmap item linked, how a tester can try it, and a checklist — tests added or updated, docs/CHANGELOG/ROADMAP updated, CREDITS updated for anything ported or newly depended on, no test-corpus files added, no network use outside user-started downloads.",
       "tags": [
-        "license",
-        "gpl",
-        "legal"
+        "documentation",
+        "github",
+        "template"
       ],
-      "complexity": "simple",
-      "layers": [
-        "documentation"
-      ],
-      "ownership": "mateusrdp"
-    },
-    {
-      "id": "config:knowledge-graph.json",
-      "type": "config",
-      "name": "knowledge-graph.json",
-      "filePath": ".ua/knowledge-graph.json",
-      "summary": "Understand Anything knowledge graph capturing the project's architecture with nodes, edges, layers, and a guided tour for codebase navigation.",
-      "tags": [
-        "knowledge-graph",
-        "ua",
-        "architecture"
-      ],
-      "complexity": "simple",
-      "layers": [
-        "configuration"
-      ],
-      "ownership": "mateusrdp"
+      "complexity": "simple"
     }
   ],
   "edges": [
     {
+      "source": "pipeline:.github/workflows/ci.yml",
+      "target": "config:clippy.toml",
+      "type": "references",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "pipeline:.github/workflows/ci.yml",
+      "target": "config:deny.toml",
+      "type": "references",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "pipeline:.github/workflows/ci.yml",
+      "target": "config:rustfmt.toml",
+      "type": "references",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
       "source": "document:README.md",
       "target": "document:CONTRIBUTING.md",
-      "type": "references"
-    },
-    {
-      "source": "document:CHANGELOG.md",
-      "target": "document:README.md",
-      "type": "references"
-    },
-    {
-      "source": "document:CONTRIBUTING.md",
-      "target": "document:CLAUDE.md",
-      "type": "references"
-    },
-    {
-      "source": "document:CONTRIBUTING.md",
-      "target": "script:check-dco.sh",
-      "type": "references"
-    },
-    {
-      "source": "document:CLAUDE.md",
-      "target": "config:ci.yml",
-      "type": "references"
+      "type": "references",
+      "direction": "forward",
+      "weight": 1.0
     },
     {
       "source": "document:CLAUDE.md",
       "target": "document:README.md",
-      "type": "references"
+      "type": "references",
+      "direction": "forward",
+      "weight": 1.0
     },
     {
-      "source": "config:ci.yml",
-      "target": "script:check-dco.sh",
-      "type": "references"
+      "source": "document:CLAUDE.md",
+      "target": "pipeline:.github/workflows/ci.yml",
+      "type": "references",
+      "direction": "forward",
+      "weight": 1.0
     },
     {
-      "source": "config:ci.yml",
-      "target": "config:deny.toml",
-      "type": "references"
+      "source": "document:CONTRIBUTING.md",
+      "target": "pipeline:.github/workflows/ci.yml",
+      "type": "references",
+      "direction": "forward",
+      "weight": 1.0
     },
     {
-      "source": "config:ci.yml",
-      "target": "config:clippy.toml",
-      "type": "references"
-    },
-    {
-      "source": "config:ci.yml",
-      "target": "config:rustfmt.toml",
-      "type": "references"
-    },
-    {
-      "source": "config:ci.yml",
-      "target": "config:dependabot.yml",
-      "type": "references"
-    },
-    {
-      "source": "config:deny.toml",
-      "target": "document:LICENSE",
-      "type": "references"
-    },
-    {
-      "source": "document:pull_request_template.md",
-      "target": "document:CONTRIBUTING.md",
-      "type": "references"
-    },
-    {
-      "source": "document:pull_request_template.md",
+      "source": "document:.github/pull_request_template.md",
       "target": "document:CHANGELOG.md",
-      "type": "references"
-    },
-    {
-      "source": "config:knowledge-graph.json",
-      "target": "document:CHANGELOG.md",
-      "type": "references"
+      "type": "references",
+      "direction": "forward",
+      "weight": 1.0
     }
   ],
   "layers": [
     {
       "id": "layer:documentation",
       "name": "Documentation",
-      "description": "Project documentation, guides, and reference materials including README, changelog, contributing guide, agent instructions, and license.",
+      "description": "What the repository is and how to work with it: the README (a dropped-plugin placeholder pointing at MusicXML), the changelog, the contribution guide, the agent session rules and the pull request template.",
       "nodeIds": [
         "document:README.md",
         "document:CHANGELOG.md",
         "document:CONTRIBUTING.md",
         "document:CLAUDE.md",
-        "document:pull_request_template.md",
-        "document:LICENSE"
+        "document:.github/pull_request_template.md"
+      ]
+    },
+    {
+      "id": "layer:ci",
+      "name": "CI",
+      "description": "The GitHub workflows and automation: ci.yml (fmt, clippy, test matrix, cargo-deny, ci-success — all waiting for a Cargo.toml that does not exist yet) and the weekly Dependabot updates.",
+      "nodeIds": [
+        "pipeline:.github/workflows/ci.yml",
+        "config:.github/dependabot.yml"
       ]
     },
     {
       "id": "layer:configuration",
-      "name": "Configuration",
-      "description": "Project configuration files for Rust tooling (clippy, rustfmt, cargo-deny), git, and the knowledge graph.",
+      "name": "Rust Tooling Configuration",
+      "description": "The tooling policies every OxiGuitar Rust repository carries from day one: clippy.toml (MSRV 1.99, test relaxations), deny.toml (licence allow-list, advisories, sources) and rustfmt.toml (edition 2024, width 100).",
       "nodeIds": [
-        "config:deny.toml",
         "config:clippy.toml",
-        "config:rustfmt.toml",
-        "config:gitignore",
-        "config:knowledge-graph.json"
-      ]
-    },
-    {
-      "id": "layer:infrastructure",
-      "name": "Infrastructure",
-      "description": "CI/CD pipeline, dependency automation, and verification scripts.",
-      "nodeIds": [
-        "config:ci.yml",
-        "config:dependabot.yml",
-        "script:check-dco.sh"
+        "config:deny.toml",
+        "config:rustfmt.toml"
       ]
     }
   ],
@@ -379,51 +237,39 @@
     {
       "order": 1,
       "title": "Project Overview",
-      "description": "Start with the README to understand the project's purpose: a placeholder scaffold for a MuseScore plugin that is no longer being built.",
+      "description": "oxiguitar-musescore is a placeholder: MuseScore support was dropped on 9 November 2026 and the repository is kept only as the empty scaffold every OxiGuitar plugin repository starts with. To bring a MuseScore score into OxiGuitar today, export it as MusicXML and use the MusicXML plugin.",
       "nodeIds": [
-        "document:README.md"
+        "document:README.md",
+        "document:CHANGELOG.md"
       ]
     },
     {
       "order": 2,
-      "title": "Agent Instructions",
-      "description": "Read CLAUDE.md for standing rules when working on this repository with Claude, including library policy, DCO sign-off, and branch management.",
+      "title": "Contributing and Agent Rules",
+      "description": "CONTRIBUTING.md covers branches and pull requests (develop is where work lands, squash-merged, ci-success required); CLAUDE.md repeats the standing agent rules and points at claude/START-HERE.md as the source of truth; the PR template is what every pull request meets first.",
       "nodeIds": [
-        "document:CLAUDE.md"
+        "document:CONTRIBUTING.md",
+        "document:CLAUDE.md",
+        "document:.github/pull_request_template.md"
       ]
     },
     {
       "order": 3,
-      "title": "Contributing",
-      "description": "Learn how to contribute: branch model, pull request workflow, and DCO sign-off process.",
+      "title": "CI",
+      "description": "ci.yml runs formatting, clippy and rustdoc on the MSRV, a six-target test matrix and cargo-deny — all skipped until the repository has a Cargo.toml, which ci-success counts as passing. Dependabot keeps the (few) dependencies current weekly.",
       "nodeIds": [
-        "document:CONTRIBUTING.md"
+        "pipeline:.github/workflows/ci.yml",
+        "config:.github/dependabot.yml"
       ]
     },
     {
       "order": 4,
-      "title": "Project Configuration",
-      "description": "Review the Rust tooling configuration: clippy lints, rustfmt formatting, and cargo-deny license/security policies.",
+      "title": "Rust Tooling Configuration",
+      "description": "The three policy files every Rust repository in the organisation shares: MSRV and test relaxations for clippy, the licence/advisory/source allow-list for cargo-deny, and the formatting settings for rustfmt.",
       "nodeIds": [
-        "config:deny.toml",
         "config:clippy.toml",
+        "config:deny.toml",
         "config:rustfmt.toml"
-      ]
-    },
-    {
-      "order": 5,
-      "title": "CI/CD Pipeline",
-      "description": "Understand the GitHub Actions workflow: formatting, linting, testing across platforms, license checking, and DCO verification.",
-      "nodeIds": [
-        "config:ci.yml"
-      ]
-    },
-    {
-      "order": 6,
-      "title": "Dependency Automation",
-      "description": "Dependabot handles weekly version updates for cargo dependencies and GitHub Actions.",
-      "nodeIds": [
-        "config:dependabot.yml"
       ]
     }
   ]

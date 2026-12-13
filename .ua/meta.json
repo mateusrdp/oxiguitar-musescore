@@ -1,21 +1,30 @@
 {
+  "lastAnalyzedCommit": "1a6abebd830a8022e0d223fb7c63f38677682a98",
+  "graphCommit": "1a6abebd830a8022e0d223fb7c63f38677682a98",
+  "analyzedAt": "2026-12-12T02:29:35.000Z",
+  "lastAnalyzedAt": "2026-12-12T02:29:35.000Z",
+  "gitCommitHash": "1a6abebd830a8022e0d223fb7c63f38677682a98",
+  "graphVersion": "1.0.0",
   "version": "1.0.0",
-  "gitCommitHash": "b67306bafee496c5eb5d76ca3d77ef6104d7d1d5",
-  "analyzedAt": "2026-11-26T03:58:59.741Z",
-  "totalNodes": 14,
-  "totalEdges": 15,
-  "totalLayers": 3,
-  "tourSteps": 6,
-  "languages": [
-    "yaml",
-    "markdown",
-    "json",
-    "toml",
-    "shell"
-  ],
-  "frameworks": [],
-  "complexity": "small",
-  "fileCount": 14,
-  "lastAnalyzedCommit": "b67306bafee496c5eb5d76ca3d77ef6104d7d1d5",
-  "graphCommit": "b67306bafee496c5eb5d76ca3d77ef6104d7d1d5"
+  "analyzedFiles": 10,
+  "stats": {
+    "totalNodes": 10,
+    "totalEdges": 8,
+    "totalLayers": 3,
+    "totalTourStops": 4,
+    "filesScanned": 10,
+    "nodeTypes": {
+      "pipeline": 1,
+      "config": 4,
+      "document": 5,
+      "file": 0,
+      "function": 0,
+      "class": 0
+    },
+    "edgeTypes": {
+      "references": 8
+    },
+    "layersCovered": 10,
+    "unassignedFileNodes": 0
+  }
 }
